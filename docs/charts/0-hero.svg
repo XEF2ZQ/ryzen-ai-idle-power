@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f17"/><stop offset="0.62" stop-color="#161b2e"/><stop offset="1" stop-color="#4a1414"/></linearGradient><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#C0504D"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient></defs>
+<rect width="1200" height="430" rx="18" fill="url(#bg)"/>
+<rect x="56" y="58" width="6" height="96" rx="3" fill="url(#bar)" />
+<text x="80" y="74" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#8b98b5" text-anchor="start" font-weight="600" letter-spacing="1.5">ZEPHYRUS G16 GA605WI.316  ·  PROART PX13 HN7306WU.318  ·  STATIC FIRMWARE ANALYSIS</text>
+<text x="78" y="124" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="50"><tspan fill="#ffffff" font-weight="800">1.57 W</tspan><tspan fill="#c9d1e3" font-weight="300" dx="14">that will not go away</tspan></text>
+<text x="80" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#c9d1e3" text-anchor="start" font-weight="normal">Why a Ryzen AI 9 HX 370 laptop idles at 4.67 W package power while a Ryzen AI 9 365 laptop idles at 3.10 W</text>
+<rect x="56" y="190" width="256" height="150" rx="12" fill="#ffffff" stroke="#ffffff" stroke-width="1" fill-opacity="0.06" stroke-opacity="0.12"/>
+<text x="76" y="248" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="44" fill="#ff9a5c" text-anchor="start" font-weight="800">4.67 W</text>
+<text x="76" y="276" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="start" font-weight="600">G16 idle package floor</text>
+<text x="76" y="297" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#c9d1e3" text-anchor="start" font-weight="normal">vs 3.10 W on the PX13</text>
+<text x="76" y="323" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#8b98b5" text-anchor="start" font-weight="normal">owner-recalled HWiNFO minima</text>
+<rect x="332" y="190" width="256" height="150" rx="12" fill="#ffffff" stroke="#ffffff" stroke-width="1" fill-opacity="0.06" stroke-opacity="0.12"/>
+<text x="352" y="248" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="44" fill="#ff9a5c" text-anchor="start" font-weight="800">+50.6%</text>
+<text x="352" y="276" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="start" font-weight="600">G16 over PX13</text>
+<text x="352" y="297" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#c9d1e3" text-anchor="start" font-weight="normal">same gap reported at</text>
+<text x="352" y="323" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#8b98b5" text-anchor="start" font-weight="normal">browsing and 1080p video</text>
+<rect x="608" y="190" width="256" height="150" rx="12" fill="#ffffff" stroke="#ffffff" stroke-width="1" fill-opacity="0.06" stroke-opacity="0.12"/>
+<text x="628" y="248" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="44" fill="#5ee08a" text-anchor="start" font-weight="800">7 / 7</text>
+<text x="628" y="276" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="start" font-weight="600">fabric power fields</text>
+<text x="628" y="297" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#c9d1e3" text-anchor="start" font-weight="normal">identical in both firmwares</text>
+<text x="628" y="323" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#8b98b5" text-anchor="start" font-weight="normal">weakens the DF power-gating lead</text>
+<rect x="884" y="190" width="256" height="150" rx="12" fill="#ffffff" stroke="#ffffff" stroke-width="1" fill-opacity="0.06" stroke-opacity="0.12"/>
+<text x="904" y="248" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="44" fill="#7fb2ff" text-anchor="start" font-weight="800">3 bytes</text>
+<text x="904" y="276" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="start" font-weight="600">differ in the GPU path</text>
+<text x="904" y="297" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#c9d1e3" text-anchor="start" font-weight="normal">x8 D3Cold, dGPU _DSM A/B</text>
+<text x="904" y="323" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#8b98b5" text-anchor="start" font-weight="normal">PX13 = 1, G16 = 0</text>
+<text x="56" y="380" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#8b98b5" text-anchor="start" font-weight="normal">No change is proven to recover any fraction of the gap. The PX13 was sold; its BIOS and logs are unavailable.</text>
+<text x="56" y="402" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#8b98b5" text-anchor="start" font-weight="normal">Nothing was written to firmware, EC, drivers or power plans.</text>
+</svg>

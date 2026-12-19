@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="494" viewBox="0 0 960 494">
+<rect width="960" height="494" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="959" height="493" fill="none" stroke="#c8c8c8"/>
+<text x="480.0" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#262626" text-anchor="middle" font-weight="normal">Setup stores: 2,373 bytes compared, 32 differ</text>
+<text x="480.0" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">Each cell is 16 bytes · only offsets named in the report are placed · the other differing bytes are counted but not located here</text>
+<text x="60" y="106" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="start" font-weight="700">PmfSetupVar</text>
+<text x="60" y="124" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">341 bytes</text>
+<text x="60" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="start" font-weight="700">0 differ</text>
+<rect x="190" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="201" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="212" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="223" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="234" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="245" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="256" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="267" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="278" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="289" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="300" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="311" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="322" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="333" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="344" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="355" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="366" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="377" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="388" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="399" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="410" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="421" y="92" width="9" height="9" rx="1.5" fill="#eceef2" />
+<text x="60" y="174" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="start" font-weight="700">AmdSetup</text>
+<text x="60" y="192" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">1,648 bytes</text>
+<text x="60" y="208" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#C0504D" text-anchor="start" font-weight="700">17 differ</text>
+<rect x="190" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="201" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="212" y="160" width="9" height="9" rx="1.5" fill="#9db8d9" />
+<rect x="223" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="234" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="245" y="160" width="9" height="9" rx="1.5" fill="#9db8d9" />
+<rect x="256" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="267" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="278" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="289" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="300" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="311" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="322" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="333" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="344" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="355" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="366" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="377" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="388" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="399" y="160" width="9" height="9" rx="1.5" fill="#9db8d9" />
+<rect x="410" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="421" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="432" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="443" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="454" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="465" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="476" y="160" width="9" height="9" rx="1.5" fill="#C0504D" />
+<rect x="487" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="498" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="509" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="520" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="531" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="542" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="553" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="564" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="575" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="586" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="597" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="608" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="619" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="630" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="641" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="652" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="663" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="674" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="685" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="696" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="707" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="718" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="729" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="740" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="751" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="762" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="773" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="784" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="795" y="160" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="190" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="201" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="212" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="223" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="234" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="245" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="256" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="267" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="278" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="289" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="300" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="311" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="322" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="333" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="344" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="355" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="366" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="377" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="388" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="399" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="410" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="421" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="432" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="443" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="454" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="465" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="476" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="487" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="498" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="509" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="520" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="531" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="542" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="553" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="564" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="575" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="586" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="597" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="608" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="619" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="630" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="641" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="652" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="663" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="674" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="685" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="696" y="171" width="9" height="9" rx="1.5" fill="#eceef2" />
+<text x="476" y="196" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#C0504D" text-anchor="start" font-weight="600">+0x1A2  Auto vs 30W</text>
+<text x="60" y="286" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="start" font-weight="700">AMD_PBS_SETUP</text>
+<text x="60" y="304" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">384 bytes</text>
+<text x="60" y="320" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#C0504D" text-anchor="start" font-weight="700">15 differ</text>
+<rect x="190" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="201" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="212" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="223" y="272" width="9" height="9" rx="1.5" fill="#C0504D" />
+<rect x="234" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="245" y="272" width="9" height="9" rx="1.5" fill="#C0504D" />
+<rect x="256" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="267" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="278" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="289" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="300" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="311" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="322" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="333" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="344" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="355" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="366" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="377" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="388" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="399" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="410" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="421" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="432" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<rect x="443" y="272" width="9" height="9" rx="1.5" fill="#eceef2" />
+<text x="478" y="281" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#C0504D" text-anchor="start" font-weight="600">+0x32  D3Cold x8</text>
+<text x="478" y="296" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#C0504D" text-anchor="start" font-weight="600">+0x51  dGPU _DSM A</text>
+<text x="478" y="311" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#C0504D" text-anchor="start" font-weight="600">+0x52  dGPU _DSM B</text>
+<rect x="60" y="366" width="10" height="10" rx="1.5" fill="#C0504D" />
+<text x="76" y="376" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">named offset that differs</text>
+<rect x="250" y="366" width="10" height="10" rx="1.5" fill="#9db8d9" />
+<text x="266" y="376" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">named offset, equal (global C-state +0x25, DF C-states +0x50, LPDDR power down +0x134)</text>
+<rect x="60" y="396" width="840" height="76" rx="8" fill="#f6f7f9" stroke="#dfe2e8" stroke-width="1" />
+<text x="78" y="418" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="700">The graphics flags move together</text>
+<text x="78" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">AMD_PBS +0x32</text>
+<text x="78" y="456" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">D3Cold, PCIe x8</text>
+<rect x="178" y="428" width="28" height="28" rx="4" fill="#4F81BD" />
+<text x="192" y="447" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<rect x="210" y="428" width="28" height="28" rx="4" fill="#C0504D" />
+<text x="224" y="447" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">0</text>
+<text x="258" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">+0x51</text>
+<text x="258" y="456" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">dGPU _DSM Fn A</text>
+<rect x="358" y="428" width="28" height="28" rx="4" fill="#4F81BD" />
+<text x="372" y="447" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<rect x="390" y="428" width="28" height="28" rx="4" fill="#C0504D" />
+<text x="404" y="447" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">0</text>
+<text x="438" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">+0x52</text>
+<text x="438" y="456" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">dGPU _DSM Fn B</text>
+<rect x="538" y="428" width="28" height="28" rx="4" fill="#4F81BD" />
+<text x="552" y="447" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<rect x="570" y="428" width="28" height="28" rx="4" fill="#C0504D" />
+<text x="584" y="447" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">0</text>
+<text x="640" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">blue = PX13, red = G16</text>
+<text x="640" y="456" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">one handler writes 0x0101 at +0x51</text>
+</svg>

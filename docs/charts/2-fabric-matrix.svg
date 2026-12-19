@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650">
+<rect width="960" height="650" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="959" height="649" fill="none" stroke="#c8c8c8"/>
+<text x="480.0" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#262626" text-anchor="middle" font-weight="normal">Fabric power policy: identical in both firmwares</text>
+<text x="480.0" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">Strix Point init path · the seven version-21 SMU table bytes and the initial feature bits</text>
+<text x="60" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b" text-anchor="start" font-weight="700" letter-spacing="1">TABLE BYTE</text>
+<text x="150" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b" text-anchor="start" font-weight="700" letter-spacing="1">FIRMWARE NAME</text>
+<text x="456" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#262626" text-anchor="middle" font-weight="600">template</text>
+<text x="556" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#262626" text-anchor="middle" font-weight="600">PX13 fixup</text>
+<text x="656" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#262626" text-anchor="middle" font-weight="600">G16 fixup</text>
+<text x="756" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#262626" text-anchor="middle" font-weight="600">match</text>
+<text x="60" y="133" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">0x104</text>
+<text x="150" y="133" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">DfCstateConfigOverride</text>
+<rect x="420" y="112" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="456" y="131" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="520" y="112" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="556" y="131" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="620" y="112" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="656" y="131" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="720" y="112" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="756" y="131" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#2c6e3c" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="167" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">0x105</text>
+<text x="150" y="167" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">DfCstateMmStutterOptEn</text>
+<rect x="420" y="146" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="456" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="520" y="146" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="556" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="620" y="146" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="656" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="720" y="146" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="756" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#2c6e3c" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="201" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">0x106</text>
+<text x="150" y="201" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">DfCstateDceElptModeEn</text>
+<rect x="420" y="180" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="456" y="199" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="520" y="180" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="556" y="199" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="620" y="180" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="656" y="199" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="720" y="180" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="756" y="199" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#2c6e3c" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="235" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">0x107</text>
+<text x="150" y="235" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">DfCstatePwrGateEn</text>
+<rect x="420" y="214" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="456" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="520" y="214" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="556" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="620" y="214" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="656" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="720" y="214" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="756" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#2c6e3c" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="269" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">0x108</text>
+<text x="150" y="269" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">DfCstateFclkPwrDnEn</text>
+<rect x="420" y="248" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="456" y="267" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="520" y="248" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="556" y="267" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="620" y="248" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="656" y="267" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="720" y="248" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="756" y="267" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#2c6e3c" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="303" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">0x109</text>
+<text x="150" y="303" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">DfCstateSelfRefrEn</text>
+<rect x="420" y="282" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="456" y="301" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="520" y="282" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="556" y="301" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="620" y="282" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="656" y="301" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="720" y="282" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="756" y="301" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#2c6e3c" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="337" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">0x10A</text>
+<text x="150" y="337" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">DfCstateUclkPwrDnEn</text>
+<rect x="420" y="316" width="72" height="28" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="456" y="335" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#7b8190" text-anchor="middle" font-weight="700">0</text>
+<rect x="520" y="316" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="556" y="335" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="620" y="316" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="656" y="335" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#2c6e3c" text-anchor="middle" font-weight="700">1</text>
+<rect x="720" y="316" width="72" height="28" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="756" y="335" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#2c6e3c" text-anchor="middle" font-weight="700">=</text>
+<rect x="516" y="211" width="180" height="34" rx="7" fill="none" stroke="#C0504D" stroke-width="2"/>
+<text x="810" y="234" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#C0504D" text-anchor="start" font-weight="600">◂ gate stays 0</text>
+<text x="60" y="392" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#262626" text-anchor="start" font-weight="700">Initial SMU feature requests (bit index)</text>
+<text x="178" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">12</text>
+<rect x="150" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="178" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="150" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="178" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(172,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">FCLK DPM</text>
+<text x="242" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">13</text>
+<rect x="214" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="242" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="214" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="242" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(236,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">SOCCLK DPM</text>
+<text x="306" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">17</text>
+<rect x="278" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="306" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="278" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="306" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(300,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">DISP clk DPM</text>
+<text x="370" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">20</text>
+<rect x="342" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="370" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="342" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="370" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(364,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">GFX DPM</text>
+<text x="434" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">21</text>
+<rect x="406" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="434" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="406" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="434" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(428,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">DS GFXCLK</text>
+<text x="498" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">22</text>
+<rect x="470" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="498" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="470" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="498" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(492,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">DS SOCCLK</text>
+<text x="562" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">24</text>
+<rect x="534" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="562" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="534" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="562" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(556,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">LP disp clk</text>
+<text x="626" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">29</text>
+<rect x="598" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="626" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="598" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="626" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(620,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">DS FCLK</text>
+<text x="690" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">41</text>
+<rect x="662" y="432" width="56" height="30" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="690" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#7b8190" text-anchor="middle" font-weight="600">clear</text>
+<rect x="662" y="468" width="56" height="30" rx="5" fill="#e4e6ea" stroke="#cfd3da" stroke-width="1" />
+<text x="690" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#7b8190" text-anchor="middle" font-weight="600">clear</text>
+<text transform="translate(684,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">Light DF</text>
+<text x="754" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">48</text>
+<rect x="726" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="754" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="726" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="754" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(748,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">DF C-states</text>
+<text x="818" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">53</text>
+<rect x="790" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="818" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="790" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="818" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(812,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">CC6</text>
+<text x="882" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">54</text>
+<rect x="854" y="432" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="882" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<rect x="854" y="468" width="56" height="30" rx="5" fill="#e9f4ec" stroke="#5aa469" stroke-width="1" />
+<text x="882" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2c6e3c" text-anchor="middle" font-weight="600">set</text>
+<text transform="translate(876,544) rotate(-35)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b">DS UMC clk</text>
+<text x="60" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#4F81BD" text-anchor="start" font-weight="700">PX13</text>
+<text x="60" y="488" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#C0504D" text-anchor="start" font-weight="700">G16</text>
+<text x="60" y="610" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">Bitmaps 0xEBFFF7FD / 0x1EF5F1F2 / 0x00000000 are the same on both. DS = deep sleep, DISP = display, LP = low power.</text>
+<text x="60" y="630" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">A set bit is a request, not residency. No dwell-time measurement exists for either machine.</text>
+</svg>

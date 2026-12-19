@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400">
+<rect width="960" height="400" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="959" height="399" fill="none" stroke="#c8c8c8"/>
+<text x="480.0" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#262626" text-anchor="middle" font-weight="normal">Measurement protocol</text>
+<text x="480.0" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">A–B–B–A, five-minute windows, ten minutes settling, replicated on a second boot</text>
+<rect x="60" y="100" width="257" height="52" rx="6" fill="#cfd3da" fill-opacity="1" />
+<text x="188.5" y="123" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#262626" text-anchor="middle" font-weight="700">settle</text>
+<text x="188.5" y="141" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#262626" text-anchor="middle" font-weight="normal">10 min</text>
+<rect x="320" y="100" width="127" height="52" rx="6" fill="#4F81BD" fill-opacity="0.9" />
+<text x="383.5" y="123" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<text x="383.5" y="141" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="normal">5 min</text>
+<rect x="450" y="100" width="127" height="52" rx="6" fill="#C0504D" fill-opacity="0.9" />
+<text x="513.5" y="123" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">B</text>
+<text x="513.5" y="141" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="normal">5 min</text>
+<rect x="580" y="100" width="127" height="52" rx="6" fill="#C0504D" fill-opacity="0.9" />
+<text x="643.5" y="123" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">B</text>
+<text x="643.5" y="141" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="normal">5 min</text>
+<rect x="710" y="100" width="127" height="52" rx="6" fill="#4F81BD" fill-opacity="0.9" />
+<text x="773.5" y="123" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<text x="773.5" y="141" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="normal">5 min</text>
+<text x="60" y="182" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">A = baseline condition · B = change under test · same screen-on state, brightness, 60 Hz, charge range and thermals</text>
+<rect x="60" y="210" width="840" height="52" rx="8" fill="#f6f7f9" stroke="#dfe2e8" stroke-width="1" />
+<text x="78" y="232" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="700">Control first:</text>
+<text x="170" y="232" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">logger-only A/A run gives the noise floor. A change counts only if the paired difference exceeds it.</text>
+<text x="78" y="252" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="700">Report:</text>
+<text x="170" y="252" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">time-weighted watts · median · P10 / P90 · minimum · missing fraction · logger-only variation</text>
+<text x="60" y="296" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">Run battery and AC as separate experiments.  Keep the screen awake.  Exclude transitions by one rule for every run.</text>
+<text x="60" y="316" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">Record package watts and independent battery discharge together.  Keep actual wake events in the analysis.</text>
+<text x="60" y="336" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#6b6b6b" text-anchor="start" font-weight="normal">Do not add overlapping savings.  No setting was changed in this investigation.</text>
+</svg>

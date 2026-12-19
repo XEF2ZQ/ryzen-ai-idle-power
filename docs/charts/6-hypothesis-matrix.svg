@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470">
+<rect width="960" height="470" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="959" height="469" fill="none" stroke="#c8c8c8"/>
+<text x="480.0" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#262626" text-anchor="middle" font-weight="normal">Which G16 experiment can separate which explanation</text>
+<text x="480.0" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">● primary discriminator   ○ partial   (mapping of the report's three tests plus the WLAN trial)</text>
+<text x="400.0" y="96" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="600">Logger + receiver</text>
+<text x="400.0" y="112" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">A/A, then removed</text>
+<text x="540.0" y="96" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="600">Eco vs Hybrid</text>
+<text x="540.0" y="112" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">60 Hz, internal panel</text>
+<text x="680.0" y="96" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="600">Static vs low-motion</text>
+<text x="680.0" y="112" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">scene, fixed route</text>
+<text x="820.0" y="96" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="600">Wi-Fi off</text>
+<text x="820.0" y="112" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">vs associated idle</text>
+<text x="318" y="156" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="end" font-weight="600">PCIe / dGPU link kept active</text>
+<rect x="336" y="132" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<rect x="476" y="132" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="540.0" cy="152" r="10" fill="#C0504D"/>
+<rect x="616" y="132" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<rect x="756" y="132" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<text x="318" y="208" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="end" font-weight="600">Display scanout limits memory sleep</text>
+<rect x="336" y="184" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<rect x="476" y="184" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="540.0" cy="204" r="9" fill="none" stroke="#C0504D" stroke-width="2.5"/>
+<rect x="616" y="184" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="680.0" cy="204" r="10" fill="#C0504D"/>
+<rect x="756" y="184" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<text x="318" y="260" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="end" font-weight="600">Recurring wakeups (USB, WLAN, polling)</text>
+<rect x="336" y="236" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="400.0" cy="256" r="10" fill="#C0504D"/>
+<rect x="476" y="236" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<rect x="616" y="236" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<rect x="756" y="236" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="820.0" cy="256" r="10" fill="#C0504D"/>
+<text x="318" y="312" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="end" font-weight="600">Observer effect of the logger itself</text>
+<rect x="336" y="288" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="400.0" cy="308" r="10" fill="#C0504D"/>
+<rect x="476" y="288" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<rect x="616" y="288" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<rect x="756" y="288" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<text x="318" y="364" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="end" font-weight="600">Sensor offset (not a real gap)</text>
+<rect x="336" y="340" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="400.0" cy="360" r="9" fill="none" stroke="#C0504D" stroke-width="2.5"/>
+<rect x="476" y="340" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="540.0" cy="360" r="9" fill="none" stroke="#C0504D" stroke-width="2.5"/>
+<rect x="616" y="340" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="680.0" cy="360" r="9" fill="none" stroke="#C0504D" stroke-width="2.5"/>
+<rect x="756" y="340" width="128" height="40" rx="6" fill="#f6f7f9" stroke="#e1e4ea" stroke-width="1" />
+<circle cx="820.0" cy="360" r="9" fill="none" stroke="#C0504D" stroke-width="2.5"/>
+<text x="60" y="420" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">A battery-only change moves whole-system watts, which would not by itself explain the package reading.</text>
+<text x="60" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">Every column is run as paired A–B–B–A windows with a logger-only control; see the protocol diagram.</text>
+</svg>

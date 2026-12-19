@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="960" height="560" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="959" height="559" fill="none" stroke="#c8c8c8"/>
+<text x="480.0" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#262626" text-anchor="middle" font-weight="normal">Where the two firmware images differ</text>
+<text x="480.0" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b6b6b" text-anchor="middle" font-weight="normal">Embedded power payloads by version · 80 ACPI templates by byte-identity</text>
+<text x="240" y="96" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#C0504D" text-anchor="middle" font-weight="700">G16 · 316</text>
+<text x="340" y="96" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#4F81BD" text-anchor="middle" font-weight="700">PX13 · 318</text>
+<text x="420" y="96" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#262626" text-anchor="middle" font-weight="700">hash</text>
+<text x="60" y="126" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">SMU subprogram 0</text>
+<rect x="190" y="106" width="100" height="28" rx="5" fill="#fbeeee" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="125" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.5D.B.0</text>
+<rect x="290" y="106" width="100" height="28" rx="5" fill="#eaf0f8" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="125" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.5D.4.0</text>
+<rect x="400" y="106" width="40" height="28" rx="5" fill="#C0504D" />
+<text x="420" y="125" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">≠</text>
+<text x="60" y="162" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">SMU subprogram 1</text>
+<rect x="190" y="142" width="100" height="28" rx="5" fill="#fbeeee" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="161" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.65.C.0</text>
+<rect x="290" y="142" width="100" height="28" rx="5" fill="#eaf0f8" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="161" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.65.4.0</text>
+<rect x="400" y="142" width="40" height="28" rx="5" fill="#C0504D" />
+<text x="420" y="161" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">≠</text>
+<text x="60" y="198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">CCX init + PM 0</text>
+<rect x="190" y="178" width="100" height="28" rx="5" fill="#fbeeee" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="197" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.5D.B.0</text>
+<rect x="290" y="178" width="100" height="28" rx="5" fill="#eaf0f8" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="197" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.5D.4.0</text>
+<rect x="400" y="178" width="40" height="28" rx="5" fill="#C0504D" />
+<text x="420" y="197" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">≠</text>
+<text x="60" y="234" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">CCX init + PM 1</text>
+<rect x="190" y="214" width="100" height="28" rx="5" fill="#fbeeee" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.65.C.0</text>
+<rect x="290" y="214" width="100" height="28" rx="5" fill="#eaf0f8" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.65.4.0</text>
+<rect x="400" y="214" width="40" height="28" rx="5" fill="#C0504D" />
+<text x="420" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">≠</text>
+<text x="60" y="270" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">Microcode patch 0</text>
+<rect x="190" y="250" width="100" height="28" rx="5" fill="#fbeeee" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="269" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.20.40.32</text>
+<rect x="290" y="250" width="100" height="28" rx="5" fill="#eaf0f8" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="269" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.20.40.1B</text>
+<rect x="400" y="250" width="40" height="28" rx="5" fill="#C0504D" />
+<text x="420" y="269" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">≠</text>
+<text x="60" y="306" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">Microcode patch 1</text>
+<rect x="190" y="286" width="100" height="28" rx="5" fill="#fbeeee" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="305" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.60.0.32</text>
+<rect x="290" y="286" width="100" height="28" rx="5" fill="#eaf0f8" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="305" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">B.60.0.E</text>
+<rect x="400" y="286" width="40" height="28" rx="5" fill="#C0504D" />
+<text x="420" y="305" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">≠</text>
+<text x="60" y="342" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">USB-C DP</text>
+<rect x="190" y="322" width="100" height="28" rx="5" fill="#e9f4ec" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="341" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">3.77.72.93</text>
+<rect x="290" y="322" width="100" height="28" rx="5" fill="#e9f4ec" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="341" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">3.77.72.93</text>
+<rect x="400" y="322" width="40" height="28" rx="5" fill="#5aa469" />
+<text x="420" y="341" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="378" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">USB SS</text>
+<rect x="190" y="358" width="100" height="28" rx="5" fill="#e9f4ec" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="377" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">3.73.94.20</text>
+<rect x="290" y="358" width="100" height="28" rx="5" fill="#e9f4ec" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="377" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">3.73.94.20</text>
+<rect x="400" y="358" width="40" height="28" rx="5" fill="#5aa469" />
+<text x="420" y="377" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="414" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#262626" text-anchor="start" font-weight="normal">USB4</text>
+<rect x="190" y="394" width="100" height="28" rx="5" fill="#e9f4ec" stroke="#cfd3da" stroke-width="1" />
+<text x="240" y="413" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">3.91.47.47</text>
+<rect x="290" y="394" width="100" height="28" rx="5" fill="#e9f4ec" stroke="#cfd3da" stroke-width="1" />
+<text x="340" y="413" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">3.91.47.47</text>
+<rect x="400" y="394" width="40" height="28" rx="5" fill="#5aa469" />
+<text x="420" y="413" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">=</text>
+<text x="60" y="450" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">Version strings come from the parser. They are not an ordering of firmware quality.</text>
+<text x="60" y="468" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">Which SMU subprogram is actually running on either machine is unconfirmed.</text>
+<text x="520" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="start" font-weight="700">PX13 ACPI templates (80)</text>
+<text x="520" y="118" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#6b6b6b" text-anchor="start" font-weight="normal">54 have a byte-identical copy in the G16 capsule · 26 do not</text>
+<rect x="520" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="558" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="596" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="634" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="672" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="710" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="748" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="786" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="824" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="862" y="134" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="520" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="558" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="596" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="634" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="672" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="710" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="748" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="786" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="824" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="862" y="172" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="520" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="558" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="596" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="634" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="672" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="710" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="748" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="786" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="824" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="862" y="210" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="520" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="558" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="596" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="634" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="672" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="710" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="748" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="786" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="824" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="862" y="248" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="520" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="558" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="596" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="634" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="672" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="710" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="748" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="786" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="824" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="862" y="286" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="520" y="324" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="558" y="324" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="596" y="324" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="634" y="324" width="32" height="32" rx="5" fill="#5aa469" fill-opacity="0.9" />
+<rect x="672" y="324" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="710" y="324" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="748" y="324" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="786" y="324" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="824" y="324" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="862" y="324" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="520" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="558" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="596" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="634" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="672" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="710" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="748" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="786" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="824" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="862" y="362" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="520" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="558" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="596" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="634" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="672" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="710" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="748" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="786" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="824" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="862" y="400" width="32" height="32" rx="5" fill="#C0504D" fill-opacity="0.9" />
+<rect x="520" y="458" width="12" height="12" rx="2" fill="#5aa469" />
+<text x="538" y="468" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">identical (54)</text>
+<rect x="650" y="458" width="12" height="12" rx="2" fill="#C0504D" />
+<text x="668" y="468" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">different (26)</text>
+<text x="520" y="490" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">Cell order is arbitrary. The 26 include the main DSDT, graphics,</text>
+<text x="520" y="506" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">WLAN and some NVMe policy. A different checksum or layout</text>
+<text x="520" y="522" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b6b6b" text-anchor="start" font-weight="normal">alone does not prove a functional change.</text>
+</svg>
